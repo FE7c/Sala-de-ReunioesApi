@@ -1,0 +1,6 @@
+@SalasReuniaoApi_HostAddress = http://localhost:5141
+
+GET {{SalasReuniaoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
